@@ -10,5 +10,5 @@ Download page: https://rexthelost.github.io/kept-fire-builds/
 ![Brazgot war beasts in the rain](shot2.jpg)
 ![The war tent](tent.jpg)
 ![The workbench's catalog book](shot7.jpg)
-![The fairy and her glitter swarm by the tree wall](shot8.jpg)
+![The war tent at night](shot8.jpg)
 ![The fishing pond, ducks and the weapon rack](shot9.jpg)
